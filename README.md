@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="410" alt="whoami · Ansh Chaudhary · Computer Systems Engineering · University of Georgia · AI Emphasis · cat interests.txt · Software Engineering · Machine Learning · Systems Engineering · Basketball Analytics · currently-building · CourtVision"></picture>&nbsp; &nbsp; <a href="https://open.spotify.com/track/7v4FolA9c2D0Fr4IlhmaZK"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/featured-still.svg"><img src="assets/featured.svg" width="410" alt="Listen to Let It Go by Keyshia Cole ft. Missy Elliott &amp; Lil’ Kim on Spotify"></picture></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="375" alt="whoami · Ansh Chaudhary · Computer Systems Engineering · University of Georgia · AI Emphasis · cat interests.txt · Software Engineering · Machine Learning · Systems Engineering · Basketball Analytics · currently-building · CourtVision"></picture>&nbsp; &nbsp; <a href="https://open.spotify.com/track/7v4FolA9c2D0Fr4IlhmaZK"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/featured-still.svg"><img src="assets/featured.svg" width="375" alt="Listen to Let It Go by Keyshia Cole ft. Missy Elliott &amp; Lil’ Kim on Spotify"></picture></a>
 </p>
 
 <p align="center">
