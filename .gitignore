@@ -1,0 +1,9 @@
+.work/
+node_modules/
+.env*
+!.env.example
+.vercel/
+*.zip
+*.log
+.DS_Store
+Thumbs.db

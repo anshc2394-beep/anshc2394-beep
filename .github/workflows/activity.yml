@@ -1,0 +1,48 @@
+name: Refresh contribution waveform
+
+on:
+  schedule:
+    - cron: '27 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-waveform
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Test the generator offline
+        run: node --test tests/activity.test.mjs
+
+      - name: Read the public contribution calendar anonymously
+        run: node scripts/activity.mjs
+
+      - name: Commit updated waveform assets
+        run: |
+          git add -- assets/activity.svg assets/activity-light.svg assets/activity-mobile.svg assets/activity-mobile-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution waveform"
+
+      - name: Push the waveform commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ]; then exit 0; fi
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
