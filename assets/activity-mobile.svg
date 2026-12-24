@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="88" viewBox="0 0 420 88" role="img" aria-labelledby="title description">
-<title id="title">GitHub activity for anshc2394-beep · 2025-12-23 to 2026-12-22</title>
+<title id="title">GitHub activity for anshc2394-beep · 2025-12-24 to 2026-12-23</title>
 <desc id="description">76 contributions in 365 days. High contrast peaks show daily counts on a square root scale. Muted tails show decay on inactive days.</desc>
 <path d="M0 32H420" stroke="#515151"/>
 <g fill="none" stroke-linecap="round" stroke-width="0.88">
-<path stroke="#747474" d="M54.66 26V38M55.81 28V36M56.96 28V36M58.11 29V35M59.26 30V34M60.41 30V34M65.01 22V42M66.16 24V40M67.32 26V38M68.47 27V37M69.62 28V36M70.77 29V35M71.92 29V35M73.07 30V34M74.22 30V34M131.75 26V38M132.90 28V36M134.05 28V36M135.21 29V35M136.36 30V34M137.51 30V34M193.89 26V38M197.34 24V40M198.49 26V38M199.64 27V37M200.79 28V36M201.95 29V35M203.10 29V35M204.25 30V34M205.40 30V34M213.45 19V45M214.60 22V42M215.75 24V40M216.90 26V38M219.21 15V49M220.36 19V45M221.51 21V43M222.66 23V41M223.81 25V39M224.96 26V38M226.11 28V36M227.26 28V36M228.41 29V35M229.56 30V34M230.71 30V34M237.62 24V40M238.77 26V38M239.92 27V37M241.07 28V36M242.22 29V35M243.37 29V35M244.52 30V34M245.67 30V34M310.11 26V38M313.56 26V38M314.71 28V36M315.86 28V36M317.01 29V35M318.16 30V34M319.32 30V34M322.77 19V45M323.92 22V42M325.07 24V40M326.22 26V38M327.37 27V37M328.52 28V36M329.67 29V35M330.82 29V35M331.97 30V34M333.12 30V34M366.49 26V38M367.64 28V36M368.79 28V36M369.95 29V35M371.10 30V34M372.25 30V34M389.51 26V38M395.26 26V38M396.41 28V36M397.56 28V36M398.71 29V35M399.86 30V34M401.01 30V34M404.47 22V42M405.62 24V40M406.77 26V38M407.92 27V37M417.12 26V38M418.27 28V36M419.42 28V36"/>
-<path stroke="#cecece" d="M53.51 23V41"><title>2026-02-07 · 1</title></path>
-<path stroke="#e0e0e0" d="M63.86 16V48"><title>2026-02-16 · 3</title></path>
-<path stroke="#cecece" d="M130.60 23V41"><title>2026-04-15 · 1</title></path>
-<path stroke="#cecece" d="M192.74 23V41"><title>2026-06-08 · 1</title></path>
-<path stroke="#e0e0e0" d="M195.04 16V48"><title>2026-06-10 · 3</title></path>
-<path stroke="#d8d8d8" d="M196.19 19V45"><title>2026-06-11 · 2</title></path>
-<path stroke="#ececec" d="M212.30 11V53"><title>2026-06-25 · 5</title></path>
-<path stroke="#ffffff" d="M218.05 4V60"><title>2026-06-30 · 9</title></path>
-<path stroke="#d8d8d8" d="M236.47 19V45"><title>2026-07-16 · 2</title></path>
-<path stroke="#e0e0e0" d="M307.81 16V48"><title>2026-09-16 · 3</title></path>
-<path stroke="#cecece" d="M308.96 23V41"><title>2026-09-17 · 1</title></path>
-<path stroke="#e0e0e0" d="M311.26 16V48"><title>2026-09-19 · 3</title></path>
-<path stroke="#cecece" d="M312.41 23V41"><title>2026-09-20 · 1</title></path>
-<path stroke="#ececec" d="M321.62 11V53"><title>2026-09-28 · 5</title></path>
-<path stroke="#ececec" d="M364.19 11V53"><title>2026-11-04 · 5</title></path>
-<path stroke="#cecece" d="M365.34 23V41"><title>2026-11-05 · 1</title></path>
-<path stroke="#cecece" d="M388.36 23V41"><title>2026-11-25 · 1</title></path>
-<path stroke="#cecece" d="M390.66 23V41"><title>2026-11-27 · 1</title></path>
-<path stroke="#cecece" d="M391.81 23V41"><title>2026-11-28 · 1</title></path>
-<path stroke="#cecece" d="M392.96 23V41"><title>2026-11-29 · 1</title></path>
-<path stroke="#cecece" d="M394.11 23V41"><title>2026-11-30 · 1</title></path>
-<path stroke="#cecece" d="M402.16 23V41"><title>2026-12-07 · 1</title></path>
-<path stroke="#e0e0e0" d="M403.32 16V48"><title>2026-12-08 · 3</title></path>
-<path stroke="#e0e0e0" d="M409.07 16V48"><title>2026-12-13 · 3</title></path>
-<path stroke="#cecece" d="M410.22 23V41"><title>2026-12-14 · 1</title></path>
-<path stroke="#e6e6e6" d="M411.37 13V51"><title>2026-12-15 · 4</title></path>
-<path stroke="#e6e6e6" d="M412.52 13V51"><title>2026-12-16 · 4</title></path>
-<path stroke="#ececec" d="M413.67 11V53"><title>2026-12-17 · 5</title></path>
-<path stroke="#e0e0e0" d="M414.82 16V48"><title>2026-12-18 · 3</title></path>
-<path stroke="#cecece" d="M415.97 23V41"><title>2026-12-19 · 1</title></path>
+<path stroke="#747474" d="M53.51 26V38M54.66 28V36M55.81 28V36M56.96 29V35M58.11 30V34M59.26 30V34M63.86 22V42M65.01 24V40M66.16 26V38M67.32 27V37M68.47 28V36M69.62 29V35M70.77 29V35M71.92 30V34M73.07 30V34M130.60 26V38M131.75 28V36M132.90 28V36M134.05 29V35M135.21 30V34M136.36 30V34M192.74 26V38M196.19 24V40M197.34 26V38M198.49 27V37M199.64 28V36M200.79 29V35M201.95 29V35M203.10 30V34M204.25 30V34M212.30 19V45M213.45 22V42M214.60 24V40M215.75 26V38M218.05 15V49M219.21 19V45M220.36 21V43M221.51 23V41M222.66 25V39M223.81 26V38M224.96 28V36M226.11 28V36M227.26 29V35M228.41 30V34M229.56 30V34M236.47 24V40M237.62 26V38M238.77 27V37M239.92 28V36M241.07 29V35M242.22 29V35M243.37 30V34M244.52 30V34M308.96 26V38M312.41 26V38M313.56 28V36M314.71 28V36M315.86 29V35M317.01 30V34M318.16 30V34M321.62 19V45M322.77 22V42M323.92 24V40M325.07 26V38M326.22 27V37M327.37 28V36M328.52 29V35M329.67 29V35M330.82 30V34M331.97 30V34M365.34 26V38M366.49 28V36M367.64 28V36M368.79 29V35M369.95 30V34M371.10 30V34M388.36 26V38M394.11 26V38M395.26 28V36M396.41 28V36M397.56 29V35M398.71 30V34M399.86 30V34M403.32 22V42M404.47 24V40M405.62 26V38M406.77 27V37M415.97 26V38M417.12 28V36M418.27 28V36M419.42 29V35"/>
+<path stroke="#cecece" d="M52.36 23V41"><title>2026-02-07 · 1</title></path>
+<path stroke="#e0e0e0" d="M62.71 16V48"><title>2026-02-16 · 3</title></path>
+<path stroke="#cecece" d="M129.45 23V41"><title>2026-04-15 · 1</title></path>
+<path stroke="#cecece" d="M191.59 23V41"><title>2026-06-08 · 1</title></path>
+<path stroke="#e0e0e0" d="M193.89 16V48"><title>2026-06-10 · 3</title></path>
+<path stroke="#d8d8d8" d="M195.04 19V45"><title>2026-06-11 · 2</title></path>
+<path stroke="#ececec" d="M211.15 11V53"><title>2026-06-25 · 5</title></path>
+<path stroke="#ffffff" d="M216.90 4V60"><title>2026-06-30 · 9</title></path>
+<path stroke="#d8d8d8" d="M235.32 19V45"><title>2026-07-16 · 2</title></path>
+<path stroke="#e0e0e0" d="M306.66 16V48"><title>2026-09-16 · 3</title></path>
+<path stroke="#cecece" d="M307.81 23V41"><title>2026-09-17 · 1</title></path>
+<path stroke="#e0e0e0" d="M310.11 16V48"><title>2026-09-19 · 3</title></path>
+<path stroke="#cecece" d="M311.26 23V41"><title>2026-09-20 · 1</title></path>
+<path stroke="#ececec" d="M320.47 11V53"><title>2026-09-28 · 5</title></path>
+<path stroke="#ececec" d="M363.04 11V53"><title>2026-11-04 · 5</title></path>
+<path stroke="#cecece" d="M364.19 23V41"><title>2026-11-05 · 1</title></path>
+<path stroke="#cecece" d="M387.21 23V41"><title>2026-11-25 · 1</title></path>
+<path stroke="#cecece" d="M389.51 23V41"><title>2026-11-27 · 1</title></path>
+<path stroke="#cecece" d="M390.66 23V41"><title>2026-11-28 · 1</title></path>
+<path stroke="#cecece" d="M391.81 23V41"><title>2026-11-29 · 1</title></path>
+<path stroke="#cecece" d="M392.96 23V41"><title>2026-11-30 · 1</title></path>
+<path stroke="#cecece" d="M401.01 23V41"><title>2026-12-07 · 1</title></path>
+<path stroke="#e0e0e0" d="M402.16 16V48"><title>2026-12-08 · 3</title></path>
+<path stroke="#e0e0e0" d="M407.92 16V48"><title>2026-12-13 · 3</title></path>
+<path stroke="#cecece" d="M409.07 23V41"><title>2026-12-14 · 1</title></path>
+<path stroke="#e6e6e6" d="M410.22 13V51"><title>2026-12-15 · 4</title></path>
+<path stroke="#e6e6e6" d="M411.37 13V51"><title>2026-12-16 · 4</title></path>
+<path stroke="#ececec" d="M412.52 11V53"><title>2026-12-17 · 5</title></path>
+<path stroke="#e0e0e0" d="M413.67 16V48"><title>2026-12-18 · 3</title></path>
+<path stroke="#cecece" d="M414.82 23V41"><title>2026-12-19 · 1</title></path>
 </g>
 <g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#a1a1aa">
 <text x="0" y="81" text-anchor="start">Dec ’25</text>
